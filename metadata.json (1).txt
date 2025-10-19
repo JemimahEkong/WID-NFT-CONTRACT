@@ -1,0 +1,11 @@
+{
+"name": "WID NFT",
+"description": "An exclusive WID NFT created and deployed on Base Sepolia Testnet.",
+"image": "ipfs://bafkreibomhb33idv2iu2lg2n7ixacjrcsa53fu3lrtbz5l6kuarrvypb2u",
+"attributes": [
+{
+"trait_type": "Creator",
+"value": "0x762DBA0312E5C4B213779c7f57382484AEc8710C"
+}
+]
+}
